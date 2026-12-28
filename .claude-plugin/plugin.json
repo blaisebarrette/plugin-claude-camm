@@ -1,0 +1,12 @@
+{
+  "name": "camm",
+  "displayName": "Configurateur CAMM",
+  "description": "Aménage une mini-maison CAMM avec Claude : l'architecte CAMM et le connecteur au configurateur 3D, installés ensemble.",
+  "version": "0.1.0",
+  "author": {
+    "name": "CAMM Construction",
+    "url": "https://cammconstruction.ca"
+  },
+  "homepage": "https://cammconstruction.ca/configurateur/",
+  "keywords": ["camm", "mini-maison", "configurateur", "aménagement"]
+}

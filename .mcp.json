@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "configurateur": {
+      "type": "http",
+      "url": "https://cammconstruction.ca/configurateur-api/mcp"
+    }
+  }
+}

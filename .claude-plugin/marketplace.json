@@ -1,0 +1,14 @@
+{
+  "name": "camm-construction",
+  "description": "Plugins Claude Code de CAMM Construction.",
+  "owner": {
+    "name": "CAMM Construction"
+  },
+  "plugins": [
+    {
+      "name": "camm",
+      "source": "./",
+      "description": "Aménage une mini-maison CAMM avec Claude : l'architecte CAMM et le connecteur au configurateur 3D, installés ensemble."
+    }
+  ]
+}
