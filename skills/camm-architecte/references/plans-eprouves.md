@@ -269,3 +269,110 @@ cuisine et du bain (allège 1,22 et plus).
 
 **Compromis à dire :** on ne monte dans le lit que par un côté et par le pied, et il n'y a
 qu'un chevet. Le bain ouvre sur l'aire de la cuisine.
+
+## Plan E : deux modules peu profonds, tout le jour d'un même bout (APACHE)
+
+C'est l'intérieur Moderne de l'APACHE dessiné par CAMM, ajusté de quelques centimètres. Pour deux modules de 2,44 de profond hors tout joints **façade contre façade** (`h1.front`
+et `h2.front`), porte-patio et galerie du même côté de l'écran (`left` de `h1`, `right` de
+`h2`).
+
+- **Un seul espace de jour.** Un passage sans porte de 3,50 m dans la jonction fermée réunit
+  cuisine, table et séjour ; les deux portes-patio donnent sur la même terrasse.
+- **La table est au bord du passage** et la chaise du bout est à cheval dessus : quatre
+  places dans un module où il n'y en aurait que deux. L'épaisseur des deux murs (0,30 m) sert
+  au recul de la chaise au lieu d'être perdue.
+- **Les pièces fermées sont à l'autre bout**, l'une contre l'autre : bain dans `h1`, chambre
+  dans `h2`. La cuisine finit contre la cloison du bain : l'eau est groupée.
+- **L'entrée de la chambre est en biais.** Un pan de 1,21 m porte la porte. Le coin coupé
+  élargit le séjour et la porte s'ouvre vers le passage, où elle ne gêne rien.
+- Télé au mur mitoyen, face au lit ; commode adossée à la cloison du séjour ; le divan-lit
+  couche deux personnes de plus.
+
+Ce lot suppose les fenêtres du modèle Moderne : au-dessus du comptoir (allège 1,04), du
+lavabo, du lit et du divan (allège 0,91). Compare les allèges lues avant de le reprendre.
+
+```json
+[
+{"jonction":{"alias":"j1","etat":"fermee","porte":{"type":"passage","position":3.4,"largeur":3.5,"hauteur":2.4}}},
+{"cloison":{"module":"h1","de":{"mur":"back","le_long":3.66},"a":{"mur":"front","le_long":1.53},"porte":{"type":"pocket","position":1.37,"largeur":0.66,"charniere":"debut"}}},
+{"ref":"n","cloison":{"module":"h2","de":{"mur":"back","le_long":2.49},"a":{"x":-0.1,"z":0.36}}},
+{"cloison":{"module":"h2","de":{"mur":"front","le_long":3.68},"a":{"x":-0.1,"z":0.36},"porte":{"type":"door","position":0.61,"largeur":0.81,"charniere":"debut","sens":"pos"}}},
+{"cuisine":{"module":"h1","contre":"back","le_long":0.85,"hautes":true,"hotte":true,"unites":[{"kind":"base","variant":"30"},{"kind":"stove","variant":"induction-2-convection"},{"kind":"dishwasher","variant":"std"},{"kind":"sink","variant":"std"},{"kind":"tower","variant":"heater-fridge-7.5"}]}},
+{"ajouter":{"module":"h1","kind":"shower","variant":"corner-32-round","coin":["right","back"]}},
+{"ajouter":{"module":"h1","kind":"sink","variant":"std","contre":"right","le_long":0.85}},
+{"ajouter":{"module":"h1","kind":"toilet","variant":"standard","contre":"right","le_long":1.55}},
+{"ajouter":{"module":"h1","kind":"coatHooks","variant":"std","contre":"back","le_long":0.08}},
+{"ref":"t","ajouter":{"module":"h1","kind":"table","variant":"120x75","x":-0.92,"z":0.69,"rot":0}},
+{"ajouter":{"module":"h1","kind":"chair","variant":"std","x":-0.92,"z":0.43,"rot":0}},
+{"ajouter":{"module":"h1","kind":"chair","variant":"std","x":-0.92,"z":0.96,"rot":180}},
+{"ajouter":{"module":"h1","kind":"chair","variant":"std","x":-1.43,"z":0.69,"rot":90}},
+{"ajouter":{"module":"h1","kind":"chair","variant":"std","x":-0.44,"z":0.69,"rot":270}},
+{"ajouter":{"module":"h1","kind":"pendantLamp","variant":"std","x":-0.92,"z":0.69,"rot":0}},
+{"ajouter":{"module":"h2","kind":"bed","variant":"double","coin":["back","left"]}},
+{"ajouter":{"module":"h2","kind":"dresser","variant":"std","contre":"@n","cote":"pos","le_long":0}},
+{"ajouter":{"module":"h2","kind":"tv","variant":"55-wall","contre":"front","le_long":3.87}},
+{"ajouter":{"module":"h2","kind":"sofaBed","variant":"std","contre":"back","le_long":2.81}},
+{"ajouter":{"module":"h2","kind":"coffeeTable","variant":"std","x":1.17,"z":0.42,"rot":180}}
+]
+```
+
+**Compromis à dire :** on ne monte dans le lit que par le côté droit et par le pied, il n'y a
+pas de garde-robe ni de chevet, et le divan-lit ouvert ferme presque le séjour. Le divan
+regarde la cuisine, pas une télé : il n'y en a pas au jour.
+
+## Plan F : deux modules en L, la terrasse dans le coude (ARFÁNG)
+
+Composé en session réelle, puis ouvert à la demande du client. Pour deux modules de 2,44 de
+profond hors tout en L : `h2` joint par son mur `front` au mur `right` de `h1`, une
+porte-patio dans chacun, sur la même terrasse. La jonction reste ouverte.
+
+- **Le jour est dans le coude.** Divan face à la porte-patio de `h1` ; table au bout `left` de
+  `h2`, à côté du passage. Rien devant les deux portes-patio.
+- **La nuit est à un bout, le bain à l'autre.** Le lit est au bout `left` de `h1`, sans
+  cloison : la vue file jusqu'au séjour. Le bain ferme le bout `right` de `h2`, en travers.
+- **L'eau est groupée** : la cuisine finit contre la cloison du bain, évier de ce côté.
+- **La douche ne couvre pas la fenêtre haute** du bout (allège 1,65, douche 2,00) : prends
+  `alcove-30`, collée à la cloison et non dans le coin. `corner-32-round` au coin est refusée.
+- Pas d'armoires hautes : la longue fenêtre de la cuisine est juste au-dessus du comptoir.
+- Un seul rangement haut, en façade, entre le passage et la porte-patio : le garde-manger.
+
+Ce lot ne touche à aucune ouverture.
+
+```json
+[
+{"ajouter":{"module":"h1","kind":"bed","variant":"queen","coin":["back","left"]}},
+{"ajouter":{"module":"h1","kind":"nightstand","variant":"std","contre":"back","le_long":1.55}},
+{"ajouter":{"module":"h1","kind":"storage","variant":"90x45x90","contre":"front","le_long":2.72}},
+{"ajouter":{"module":"h1","kind":"coatHooks","variant":"std","contre":"front","le_long":2.33}},
+{"ajouter":{"module":"h1","kind":"sofa","variant":"std","contre":"back","le_long":3.2}},
+{"ref":"b","cloison":{"module":"h2","de":{"mur":"back","le_long":4.04},"a":{"mur":"front","le_long":1.15},"porte":{"type":"pocket","position":1.0,"largeur":0.66,"charniere":"fin"}}},
+{"ajouter":{"module":"h2","kind":"shower","variant":"alcove-30","contre":"back","le_long":4.09}},
+{"ajouter":{"module":"h2","kind":"toilet","variant":"standard","coin":["front","right"]}},
+{"ajouter":{"module":"h2","kind":"sink","variant":"narrow","contre":"front","le_long":0.48}},
+{"cuisine":{"module":"h2","contre":"back","le_long":1.42,"hautes":false,"unites":[{"kind":"fridge","variant":"7.5"},{"kind":"base","variant":"30"},{"kind":"stove","variant":"induction-2-convection"},{"kind":"base","variant":"45"},{"kind":"sink","variant":"std"}]}},
+{"ajouter":{"module":"h2","kind":"storage","variant":"60x45x180","contre":"front","le_long":3.17}},
+{"ajouter":{"module":"h2","kind":"table","variant":"120x75","x":-2.21,"z":-0.46,"rot":90}},
+{"ajouter":{"module":"h2","kind":"chair","variant":"std","x":-1.8,"z":-0.82,"rot":270}},
+{"ajouter":{"module":"h2","kind":"chair","variant":"std","x":-1.8,"z":-0.35,"rot":270}},
+{"ajouter":{"module":"h2","kind":"chair","variant":"std","x":-2.21,"z":0.2,"rot":180}},
+{"ajouter":{"module":"h2","kind":"pendantLamp","variant":"globe","x":-2.21,"z":-0.46,"rot":0}}
+]
+```
+
+**Compromis à dire :** le lit est loin du bain, on traverse le séjour et la cuisine ; un seul
+côté du lit est libre ; ni garde-robe, ni laveuse-sécheuse, ni télé. À l'année pour deux, le
+rangement manque : propose la variante fermée.
+
+### Variante : chambre fermée
+
+Prends-la si la personne veut une chambre fermée. Retire du lot le chevet et les crochets, et
+ajoute une armoire haute à côté du lit, une cloison entre les deux fenêtres et des crochets
+côté séjour. Le chevet n'y entre plus.
+
+```json
+[
+{"ref":"p","cloison":{"module":"h1","de":{"mur":"back","le_long":2.53},"a":{"mur":"front","le_long":2.66},"porte":{"type":"pocket","position":0.95,"largeur":0.66,"charniere":"fin"}}},
+{"ajouter":{"module":"h1","kind":"storage","variant":"std","contre":"back","le_long":1.56}},
+{"ajouter":{"module":"h1","kind":"coatHooks","variant":"std","contre":"@p","cote":"neg","le_long":1.45}}
+]
+```

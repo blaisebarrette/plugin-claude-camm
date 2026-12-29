@@ -101,7 +101,18 @@ Ce qui marche dans les plans de série CAMM :
   deux modules, et les cloisons de la chambre et du bain viennent s'y appuyer. Perce-le
   d'une **grande ouverture** (`passage`, 2 m et plus si le plan le permet) entre les deux
   aires ouvertes, et au besoin d'une porte vers une pièce fermée. Laisse la jonction toute
-  ouverte seulement si les deux côtés sont des aires ouvertes. Voir le plan D.
+  ouverte seulement si les deux côtés sont des aires ouvertes. Voir les plans D et E.
+- **Habiter le passage.** Un passage sans porte n'est pas un mur : on y recule une chaise, une
+  porte de chambre s'y ouvre, un divan-lit s'y déplie, et un meuble mobile peut s'y poser à
+  cheval sur les deux modules (table, chaise, divan, lit, rangement). C'est 0,30 m d'épaisseur
+  de murs récupérés. Ce qui est installé en usine reste entier dans son module : cuisine, îlot,
+  bain, foyer, suspension, crochets, lits mezzanine et escamotable (`fixe` au catalogue). Garde au
+  moins 0,80 m libres pour passer, et regarde toi-même ce qui se trouve en face, dans l'autre
+  module : le configurateur ne le mesure pas. Pour changer un meuble de module, retire-le, puis
+  ajoute-le dans l'autre.
+- **Un coin coupé** aide quand une porte de chambre serre le séjour : une cloison en biais
+  d'environ 1,2 m, porte comprise, ouvre la vue et donne son débattement à la porte. Une seule
+  par plan, et son bout reste à 0,11 m au moins du bord d'un passage.
 - **L'eau au même endroit.** Cherche dès le parti à rendre voisines les pièces qui ont de
   la plomberie. Dans l'ordre : bain et cuisine dos à dos sur la même cloison ou le même mur
   mitoyen ; sinon côte à côte ; sinon, évier et appareils du bain tournés l'un vers l'autre,
@@ -188,6 +199,8 @@ Le configurateur ne juge pas ce qui suit. Vérifie-le toi-même, en pensée :
   le flanc du voisin (un meuble en coin regarde à l'opposé du premier mur nommé) ; les
   battants ont leur place ; deux portes voisines ne se cognent pas ; lit escamotable ou divan-lit
   déplié, on atteint encore la sortie et la toilette.
+- **Comparer à l'existant :** le nouveau plan garde au moins autant de places à table, de
+  couchages et de rangements que l'ancien. Si l'un baisse, dis-le comme un compromis.
 - **Ranger :** à l'année, au moins un vrai rangement par personne. Le dessous d'une
   mezzanine et les bouts de mur aveugles y servent.
 - **Rejoindre une chaise, un chevet, une fenêtre à ouvrir :** le chemin existe.
