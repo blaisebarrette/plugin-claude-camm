@@ -176,10 +176,37 @@ fenêtre basse, un divan (0,80), une chaise (0,85) ou un comptoir est refusé. G
 pour le passage, la porte-patio ou une table (0,75) si l'allège le permet.
 
 Si le programme n'entre pas, ne le tasse pas. Change de meuble avant de changer de
-plan : lit double au lieu de grand, mezzanine ou escamotable, table 60x60, lavabo
-étroit, douche `corner-32-round`, îlot retiré. S'il manque encore de la place, dis
+plan : lit double au lieu de grand, mezzanine ou escamotable, table 60x60 ou
+rabattable, lavabo étroit, douche `corner-32-round`, îlot retiré. S'il manque encore de la place, dis
 franchement ce que ce module peut offrir, et propose l'arbitrage : renoncer à la
 chambre fermée, agrandir, ou ajouter un module.
+
+**Meubles à choisir selon le besoin** (cotes, `ouvert` et `facture` : au catalogue)
+
+- **Divan en L** (`cornerSofa`), pour recevoir ou s'étendre. `left` ou `right` : côté de la
+  méridienne quand on regarde le divan de face, dans le même sens que `le_long`. En `coin`,
+  mets-la contre le second mur : `coin: ["back", "left"]` demande `left`,
+  `coin: ["back", "right"]` demande `right`. Elle ne coupe alors pas la pièce. La table basse
+  va dans le creux : `face_a` le divan, `distance` 0,3. Il ne se déplie pas : pour coucher des
+  invités, prends le divan-lit.
+- **Table rabattable** (`foldTable`), quand la table sert peu ou que la pièce sert à autre
+  chose. Sièges par `autour`, comme une table : 3 au plus, 4 pour la `120x60`. Elle est
+  dessinée repliée.
+- **Table 6 places** (`table`, `180x90`) : six chaises demandent un module de plus de 8 pi de
+  profond. En 8 pi, adosse-la, les deux bouts libres : cinq chaises.
+- **Bébé :** table à langer murale au bain ou dans la chambre ; `lengthwise` si le mur est
+  étroit, mais elle avance de 0,88 m une fois ouverte, au lieu de 0,50.
+- **Rabats :** garde libre toute l'avancée `ouvert`, chaises exceptées, et place-les hors du
+  chemin principal. Le contrôle voit les meubles qui les bloquent, pas le passage coupé.
+- **Étagères** (`shelf`) : `narrow` pour un bout de mur, `low` sous une fenêtre, `wall` ou
+  `single-wall` au-dessus d'un divan ou d'un bureau quand le plancher manque. Elles ne
+  remplacent pas un rangement fermé.
+- **Décor**, si on le demande ou pour finir un coin : cadre au-dessus du divan ou du lit,
+  miroir près de l'entrée ou de la garde-robe (`wall` en petit espace), plante près d'une
+  fenêtre (au plancher seulement), arbre à chat pour qui a un chat. Le contrôle les croit
+  faciles à pousser : tiens-les toi-même hors des passages et du devant des meubles.
+- **Prix :** un meuble sans `facture` n'est pas compris au prix. Dis-le si tu en poses un gros
+  (divan en L, table rabattable, étagères).
 
 ### 4. Poser dans le bon ordre
 
