@@ -229,3 +229,43 @@ seul chevet ; lavabo étroit ; pas de lingerie au bain.
 cuisine, mais la reprend à `h2`, donc à la chambre. Essayé avec le lit centré : 0,28 m
 de transfert donne 0,90 devant la cuisine et ne laisse que 0,27 de chaque côté d'un grand
 lit. Propose plutôt de reculer l'îlot.
+
+## Plan D : deux modules peu profonds (2,14), une seule cloison entre les deux
+
+Pour deux modules de 2,44 de profond hors tout, `h2` joint par son mur `back` au mur
+`front` de `h1`, porte-patio et galerie au mur `left` de chacun.
+
+- **La jonction est fermée** et sert de mur aux deux modules. Un passage de 2,20 m relie la
+  cuisine au séjour ; une porte coulissante de 0,70 m mène à la chambre.
+- `h1` : cuisine au mur `back`, table, bain au bout `right`. `h2` : séjour, puis chambre au
+  bout `right`. Une seule cloison par module, droite, d'un mur à l'autre.
+- Par rapport au même plan avec la jonction ouverte et une cloison de chaque côté : environ
+  0,7 m² de plus pour la chambre et le bain, 4 m de cloison en moins, et plus de fente entre
+  les deux.
+
+Les `position` dans la jonction se mesurent sur le mur `mur_de`, ici `front` de `h1` : elles
+partent donc de la droite de l'écran. Ce lot suppose les fenêtres hautes au-dessus de la
+cuisine et du bain (allège 1,22 et plus).
+
+```json
+[
+{"jonction":{"alias":"j1","etat":"fermee","porte":{"type":"passage","position":3.94,"largeur":2.2,"hauteur":2.4}}},
+{"jonction":{"alias":"j1","etat":"fermee","porte":{"type":"pocket","position":2.1,"largeur":0.7,"charniere":"debut"}}},
+{"ref":"n","cloison":{"module":"h1","de":{"mur":"back","le_long":3.57},"a":{"mur":"front","le_long":1.62},"porte":{"type":"pocket","position":1.2,"largeur":0.66,"charniere":"debut"}}},
+{"ref":"v","cloison":{"module":"h2","de":{"mur":"front","le_long":2.65},"a":{"mur":"back","le_long":2.54}}},
+{"cuisine":{"module":"h1","contre":"back","le_long":0.75,"hautes":false,"unites":[{"kind":"base","variant":"30"},{"kind":"stove","variant":"induction-2-convection"},{"kind":"base","variant":"60"},{"kind":"sink","variant":"std"},{"kind":"fridge","variant":"4.5"}]}},
+{"ajouter":{"module":"h1","kind":"shower","variant":"corner-32-round","contre":"back","le_long":3.63}},
+{"ajouter":{"module":"h1","kind":"toilet","variant":"standard","contre":"back","le_long":4.46}},
+{"ajouter":{"module":"h1","kind":"sink","variant":"std","contre":"front","le_long":0.35}},
+{"ref":"t","ajouter":{"module":"h1","kind":"table","variant":"120x75","x":-0.9,"z":0.68,"rot":0}},
+{"ajouter":{"module":"h1","kind":"chair","variant":"std","autour":"@t","places":2}},
+{"ajouter":{"module":"h2","kind":"bed","variant":"double","coin":["front","right"]}},
+{"ajouter":{"module":"h2","kind":"nightstand","variant":"std","contre":"front","le_long":1.38}},
+{"ajouter":{"module":"h2","kind":"sofaBed","variant":"std","contre":"@v","cote":"neg","le_long":0.05}},
+{"ajouter":{"module":"h2","kind":"storage","variant":"std","contre":"@v","cote":"pos","le_long":0.45}},
+{"ajouter":{"module":"h2","kind":"coffeeTable","variant":"std","x":-1.65,"z":0.05,"rot":90}}
+]
+```
+
+**Compromis à dire :** on ne monte dans le lit que par un côté et par le pied, et il n'y a
+qu'un chevet. Le bain ouvre sur l'aire de la cuisine.

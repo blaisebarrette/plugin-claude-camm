@@ -94,6 +94,14 @@ Ce qui marche dans les plans de série CAMM :
   pièces fermées à l'arrière. La porte d'entrée y donne sur un petit vestibule qui
   dessert aussi la chambre et le bain : un seul espace, trois usages, aucun couloir. C'est
   le parti préféré de CAMM (plan B de la référence).
+- **Fermer la jonction dès qu'une pièce fermée la borde.** Entre deux modules, il y a déjà
+  l'épaisseur de deux murs, environ 0,30 m. Si tu laisses la jonction ouverte et montes une
+  cloison de chaque côté, tu crées une fente étroite, inutilisable, et tu paies deux cloisons
+  pour rien. Ferme plutôt la jonction (`jonction`, `etat` fermee) : ce mur unique sert aux
+  deux modules, et les cloisons de la chambre et du bain viennent s'y appuyer. Perce-le
+  d'une **grande ouverture** (`passage`, 2 m et plus si le plan le permet) entre les deux
+  aires ouvertes, et au besoin d'une porte vers une pièce fermée. Laisse la jonction toute
+  ouverte seulement si les deux côtés sont des aires ouvertes. Voir le plan D.
 - **L'eau au même endroit.** Cherche dès le parti à rendre voisines les pièces qui ont de
   la plomberie. Dans l'ordre : bain et cuisine dos à dos sur la même cloison ou le même mur
   mitoyen ; sinon côte à côte ; sinon, évier et appareils du bain tournés l'un vers l'autre,
@@ -170,6 +178,8 @@ Le configurateur ne juge pas ce qui suit. Vérifie-le toi-même, en pensée :
   court et sans détour par une pièce sèche.
 - **Travailler :** il reste au moins 0,60 m derrière le bureau pour la chaise. Un couloir
   n'est pas un bureau.
+- **Chercher les fentes :** aucun espace de moins de 0,60 m entre deux cloisons, ni entre une
+  cloison et une jonction. S'il ne mène nulle part et ne range rien, supprime une cloison.
 - **S'asseoir :** depuis le divan ou la table, on voit dehors. Chaque chaise recule
   sans bloquer le passage principal.
 - **Dormir :** pas de tête de lit contre la toilette ou le frigo si un autre mur est
