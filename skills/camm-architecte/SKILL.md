@@ -86,6 +86,21 @@ Ce qui marche dans les plans de série CAMM :
   module plus profond. Il laisse la façade au séjour.
 - **Cuisine linéaire au mur bas**, 2,2 à 2,5 m, voisine du bain : l'eau reste
   groupée, et le mur haut garde les grandes fenêtres.
+- **Cuisine en L ou en U** si la pièce est assez large. Chaque rangée est une cuisine, dans
+  le même lot, celle qui porte le module de coin (`corner`) d'abord. Face à son mur, le
+  module est le premier des `unites` si le coin de la pièce est à gauche, le dernier s'il
+  est à droite. Pose ensuite l'autre rangée, sans module de coin, avec l'ancrage `coin` : son
+  mur, puis celui de la première. Exemple au coin `back` et `left` : la première en
+  `coin: ["back", "left"]`, module de coin en premier ; la seconde en
+  `coin: ["left", "back"]`. Elle se joint seule, à 0,61 m du coin.
+  - En L, compte 0,61 m plus la longueur du bras sur le mur voisin.
+  - En U, la rangée du fond porte un module de coin à chaque bout et remplit son mur : la
+    somme de ses largeurs fait la longueur du mur, moins 0,30 m au plus (une garniture
+    ferme ce reste). Garde 0,90 m entre les deux bras : un mur du fond de 2,12 m au moins.
+  - Un seul évier, une seule cuisinière, un seul frigo pour l'ensemble ; les colonnes aux
+    bouts libres, jamais au coin.
+  - Dans la lecture, `coins` dit à quelle cuisine chaque coin est joint (`jointe`) ;
+    `ouvert` : aucun mur ne le ferme, à corriger.
 - **Table sous la fenêtre de façade**, face à la cuisine.
 - **Lit mezzanine au-dessus du divan**, au bout opposé au bain : deux usages sur la
   même surface.
