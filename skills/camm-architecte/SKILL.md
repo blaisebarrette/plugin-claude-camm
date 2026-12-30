@@ -208,7 +208,9 @@ chambre fermée, agrandir, ou ajouter un module.
   remplacent pas un rangement fermé.
 - **Décor**, si on le demande ou pour finir un coin : cadre au-dessus du divan ou du lit,
   miroir près de l'entrée ou de la garde-robe (`wall` en petit espace), plante près d'une
-  fenêtre (au plancher seulement), arbre à chat pour qui a un chat. Le contrôle les croit
+  fenêtre (ou posée sur un meuble ou un
+  comptoir qui a un `dessus` : son x, z au-dessus de lui ; si tu déplaces le meuble, replace-la),
+  arbre à chat pour qui a un chat. Le contrôle les croit
   faciles à pousser : tiens-les toi-même hors des passages et du devant des meubles.
 - **Prix :** un meuble sans `facture` n'est pas compris au prix. Dis-le si tu en poses un gros
   (divan en L, table rabattable, étagères).
